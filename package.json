@@ -4,7 +4,7 @@
   "displayName": "RPG Framework Starter",
   "description": "What the RPG Framework needs to start a game: its modules and the packages they use, and a sample composition root to begin from.",
   "dependencies": {
-    "com.rpgframework.audio": "8.0.0",
+    "com.rpgframework.audio": "8.0.1",
     "com.rpgframework.battle": "0.1.0",
     "com.rpgframework.battle.sharedtypes": "0.3.0",
     "com.rpgframework.core": "0.10.0",
@@ -13,7 +13,7 @@
     "com.rpgframework.di": "7.0.0",
     "com.rpgframework.field": "0.5.0",
     "com.rpgframework.field.sharedtypes": "0.4.0",
-    "com.rpgframework.localisation": "4.1.0",
+    "com.rpgframework.localisation": "4.1.1",
     "com.rpgframework.menu": "0.7.0",
     "com.rpgframework.menu.sharedtypes": "0.5.0",
     "com.rpgframework.modulerouter": "0.2.0",
