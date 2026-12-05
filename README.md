@@ -23,6 +23,7 @@ The sample is the game's side of the framework:
   players, the transitions, the dialogue window, the variable map — and the stores the modules share;
 - **module and scene databases**, naming each module's interface and scene;
 - **an item database and its effects' code**, what using a Potion, a Tent or the Horn does, bound by the installer;
+- **a spell database and each member's spells**, learned and paid for in MP, by a provider the installer binds;
 - **a module router** deriving from `DefaultModuleRouter`;
 - **a variable map with every required variable**, the player's settings among them — and nine Session variables the
   framework's 2D test project's use cases store into, `UseCaseBattleResult`, `UseCaseCountdownLeft`, `UseCaseAnswer`,
