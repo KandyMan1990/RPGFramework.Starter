@@ -24,6 +24,8 @@ The sample is the game's side of the framework:
 - **module and scene databases**, naming each module's interface and scene;
 - **an item database and its effects' code**, what using a Potion, a Tent or the Horn does, bound by the installer;
 - **a spell database and each member's spells**, learned and paid for in MP, by a provider the installer binds;
+- **an equipment database and what each piece gives**: a weapon, armour and an accessory a member, their `Attack`
+  and `Defence` worked out from their level and what they wear by a provider the installer binds;
 - **a module router** deriving from `DefaultModuleRouter`;
 - **a variable map with every required variable**, the player's settings among them — and nine Session variables the
   framework's 2D test project's use cases store into, `UseCaseBattleResult`, `UseCaseCountdownLeft`, `UseCaseAnswer`,
