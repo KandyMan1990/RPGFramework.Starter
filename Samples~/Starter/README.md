@@ -18,7 +18,7 @@ As with a new project from a template, a few steps come first:
    Field Sample's `FieldModule`; both scenes' input adapters already use the Starter's actions.
 2. **Install the menu's text**: RPG Framework > Menu > Install Sample Text. The game reads its text from
    `StreamingAssets` as it starts, and a sample cannot put files there itself.
-3. **Export the fields**: RPG Framework > Field Designer Window, **Add New Field Entry** for each of the 2D Field
+3. **Export the fields**: RPG Framework > Game Data, its Fields tab, **Add New Field Entry** for each of the 2D Field
    Sample's fields, its **Field Prefab** `SampleField` and then `SampleTileField`, then **Export Runtime Data** into the
    2D Field Sample's folder, namespace `RPGFramework.Field.Sample2D`. It builds the fields' bundles into
    `StreamingAssets` and writes the sample's `FieldDatabase.cs` again.
