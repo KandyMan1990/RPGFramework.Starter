@@ -26,8 +26,11 @@ The sample is the game's side of the framework:
 - **a spell database and each member's spells**, learned and paid for in MP, by a provider the installer binds;
 - **an equipment database and what each piece gives**: a weapon, armour and an accessory a member, their `Attack`
   and `Defence` worked out from their level and what they wear by a provider the installer binds;
+- **a shop database and the code that sells spells**: a general store, an armoury and a magic shop, whose spells one
+  member at a time learns;
 - **a module router** deriving from `DefaultModuleRouter`;
-- **a variable map with every required variable**, the player's settings among them — and nine Session variables the
+- **a variable map with every required variable**, the player's settings among them, `RareWares`, for which the general
+  store shows its Tent — and nine Session variables the
   framework's 2D test project's use cases store into, `UseCaseBattleResult`, `UseCaseCountdownLeft`, `UseCaseAnswer`,
   `UseCaseMusicPlaying`, `UseCaseStandX`, `UseCaseStandY`, `UseCaseStandZ`, `UseCaseStandDirection` and
   `UseCaseInRange`, which a game can delete; its `GameOverField` names `GameOver`, that project's game-over field, so set it to your own — **and input
