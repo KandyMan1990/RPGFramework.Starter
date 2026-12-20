@@ -1,11 +1,42 @@
 # RPGFramework.Starter
 
-Where a game on the RPG Framework begins: one package that installs the framework's modules and the packages they use,
-and a sample that is a game's composition root, ready to change.
+Where a game on the RPG Framework begins: one package depending on every module of the framework and the packages they
+use, and a sample that is a game's composition root, ready to change.
 
-Requires Unity 6000.7 or newer. Installing it installs RPGFramework.Core, Field, Menu, Battle and the module router,
-with their shared types, RPGFramework.Audio, RPGFramework.DI, RPGFramework.Localisation, the Input System and
-Unity.Mathematics. The debug room is installed separately.
+Requires Unity 6000.7 or newer, RPGFramework.Core, Field, Menu, Battle and the module router, with their shared types,
+RPGFramework.Audio, RPGFramework.DI, RPGFramework.Hashing, RPGFramework.Localisation, the Input System and
+Unity.Mathematics, each listed under *Installation*. The debug room is installed separately.
+
+---
+
+## Installation
+
+Add these lines to the `dependencies` in your project's `Packages/manifest.json`: the Starter's own line, and one for
+every framework package it uses. Unity's Package Manager fetches a git package's dependencies only from a registry,
+never from their repositories, so every one must be listed. Each line is at its release, except Battle and the Starter.
+They have no release yet and follow their `main` branch, which moves only when the framework is released. To update
+them, take every line again from this README on `main`. The Input System, Unity.Mathematics, Burst and Cinemachine come
+with Unity and need no line.
+
+```json
+"com.rpgframework.audio": "https://github.com/KandyMan1990/RPGFramework.Audio.git#v8.1.0",
+"com.rpgframework.battle": "https://github.com/KandyMan1990/RPGFramework.Battle.git",
+"com.rpgframework.battle.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Battle.SharedTypes.git#v0.3.0",
+"com.rpgframework.core": "https://github.com/KandyMan1990/RPGFramework.Core.git#v0.11.0",
+"com.rpgframework.core.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Core.SharedTypes.git#v0.4.0",
+"com.rpgframework.debugroom.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.DebugRoom.SharedTypes.git#v0.2.0",
+"com.rpgframework.di": "https://github.com/KandyMan1990/RPGFramework.DI.git#v7.0.1",
+"com.rpgframework.field": "https://github.com/KandyMan1990/RPGFramework.Field.git#v0.6.0",
+"com.rpgframework.field.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Field.SharedTypes.git#v0.4.0",
+"com.rpgframework.hashing": "https://github.com/KandyMan1990/RPGFramework.Hashing.git#v3.0.0",
+"com.rpgframework.localisation": "https://github.com/KandyMan1990/RPGFramework.Localisation.git#v4.2.0",
+"com.rpgframework.menu": "https://github.com/KandyMan1990/RPGFramework.Menu.git#v0.8.0",
+"com.rpgframework.menu.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Menu.SharedTypes.git#v0.6.0",
+"com.rpgframework.modulerouter": "https://github.com/KandyMan1990/RPGFramework.ModuleRouter.git#v0.3.0",
+"com.rpgframework.starter": "https://github.com/KandyMan1990/RPGFramework.Starter.git"
+```
+
+The debug room is one more line, RPGFramework.DebugRoom's own, from its README: everything else it needs is above.
 
 ---
 
