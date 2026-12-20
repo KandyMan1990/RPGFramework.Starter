@@ -19,20 +19,20 @@ them, take every line again from this README on `main`. The Input System, Unity.
 with Unity and need no line.
 
 ```json
-"com.rpgframework.audio": "https://github.com/KandyMan1990/RPGFramework.Audio.git#v8.1.0",
+"com.rpgframework.audio": "https://github.com/KandyMan1990/RPGFramework.Audio.git#v8.2.0",
 "com.rpgframework.battle": "https://github.com/KandyMan1990/RPGFramework.Battle.git",
-"com.rpgframework.battle.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Battle.SharedTypes.git#v0.3.0",
-"com.rpgframework.core": "https://github.com/KandyMan1990/RPGFramework.Core.git#v0.11.0",
+"com.rpgframework.battle.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Battle.SharedTypes.git#v0.3.1",
+"com.rpgframework.core": "https://github.com/KandyMan1990/RPGFramework.Core.git#v0.12.0",
 "com.rpgframework.core.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Core.SharedTypes.git#v0.4.0",
-"com.rpgframework.debugroom.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.DebugRoom.SharedTypes.git#v0.2.0",
-"com.rpgframework.di": "https://github.com/KandyMan1990/RPGFramework.DI.git#v7.0.1",
-"com.rpgframework.field": "https://github.com/KandyMan1990/RPGFramework.Field.git#v0.6.0",
-"com.rpgframework.field.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Field.SharedTypes.git#v0.4.0",
+"com.rpgframework.debugroom.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.DebugRoom.SharedTypes.git#v0.2.1",
+"com.rpgframework.di": "https://github.com/KandyMan1990/RPGFramework.DI.git#v7.1.0",
+"com.rpgframework.field": "https://github.com/KandyMan1990/RPGFramework.Field.git#v0.7.0",
+"com.rpgframework.field.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Field.SharedTypes.git#v0.4.1",
 "com.rpgframework.hashing": "https://github.com/KandyMan1990/RPGFramework.Hashing.git#v3.0.0",
-"com.rpgframework.localisation": "https://github.com/KandyMan1990/RPGFramework.Localisation.git#v4.2.0",
-"com.rpgframework.menu": "https://github.com/KandyMan1990/RPGFramework.Menu.git#v0.8.0",
-"com.rpgframework.menu.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Menu.SharedTypes.git#v0.6.0",
-"com.rpgframework.modulerouter": "https://github.com/KandyMan1990/RPGFramework.ModuleRouter.git#v0.3.0",
+"com.rpgframework.localisation": "https://github.com/KandyMan1990/RPGFramework.Localisation.git#v4.2.1",
+"com.rpgframework.menu": "https://github.com/KandyMan1990/RPGFramework.Menu.git#v0.9.0",
+"com.rpgframework.menu.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Menu.SharedTypes.git#v0.7.0",
+"com.rpgframework.modulerouter": "https://github.com/KandyMan1990/RPGFramework.ModuleRouter.git#v0.4.0",
 "com.rpgframework.starter": "https://github.com/KandyMan1990/RPGFramework.Starter.git"
 ```
 
@@ -52,22 +52,24 @@ The sample is the game's side of the framework:
 - **an entry point scene**, which builds the framework from the game's global installer and enters the first module;
 - **a global installer** binding what the framework asks the game for — the localisation service, the music and SFX
   players, the transitions, the dialogue window, the variable map — and the stores the modules share;
-- **module and scene databases**, naming each module's interface and scene;
+- **a module database**, giving each module's id its interface and its scene's name;
 - **an item database and its effects' code**, what using a Potion, a Tent or the Horn does, bound by the installer;
 - **a spell database and each member's spells**, learned and paid for in MP, by a provider the installer binds;
 - **an equipment database and what each piece gives**: a weapon, armour and an accessory a member, their `Attack`
   and `Defence` worked out from their level and what they wear by a provider the installer binds;
 - **a shop database and the code that sells spells**: a general store, an armoury and a magic shop, whose spells one
   member at a time learns;
+- **a codex database**, a Journal and a Bestiary: Arrival, and the Slime, the Wolf and the Bandit, which a battle
+  marks met and beaten;
 - **a module router** deriving from `DefaultModuleRouter`;
 - **a variable map with every required variable**, the player's settings among them, `RareWares`, for which the general
-  store shows its Tent — and nine Session variables the
+  store shows its Tent, `CodexJournal` and `CodexBestiary`, the codex's states — and thirteen Session variables the
   framework's 2D test project's use cases store into, `UseCaseBattleResult`, `UseCaseCountdownLeft`, `UseCaseAnswer`,
-  `UseCaseMusicPlaying`, `UseCaseStandX`, `UseCaseStandY`, `UseCaseStandZ`, `UseCaseStandDirection` and
-  `UseCaseInRange`, which a game can delete; its `GameOverField` names `GameOver`, that project's game-over field, so set it to your own — **and input
-  actions**: a `Player` map for the field and battle, and the `UI` map the menus and UI Toolkit
-  read; with the debug room's define, 0 held in a field opens the room, being bound to all five of the room's
-  combination actions;
+  `UseCaseMusicPlaying`, `UseCaseStandX`, `UseCaseStandY`, `UseCaseStandZ`, `UseCaseStandDirection`, `UseCaseInRange`,
+  `UseCasePartySlot`, `UseCaseCharacterJoined`, `UseCaseItemCount` and `UseCaseCodexState`, which a game can delete; its
+  `GameOverField` names `GameOver`, that project's game-over field, so set it to your own — **and input actions**: a
+  `Player` map for the field and battle, and the `UI` map the menus and UI Toolkit read; with the debug room's define, 0
+  held in a field opens the room, being bound to all five of the room's combination actions;
 - **a splash screen module of its own**, showing how a game adds a module: an id, an interface, a module, the component
   binding it in its scene, and a route.
 
