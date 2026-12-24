@@ -59,11 +59,12 @@ The sample is the game's side of the framework:
   and `Defence` worked out from their level and what they wear by a provider the installer binds;
 - **a shop database and the code that sells spells**: a general store, an armoury and a magic shop, whose spells one
   member at a time learns;
-- **a codex database**, a Journal and a Bestiary: Arrival, and the Slime, the Wolf and the Bandit, which a battle
-  marks met and beaten;
+- **a codex database**, a Journal, a Bestiary and Tutorials: Arrival; the Slime, the Wolf and the Bandit, which a battle
+  marks met and beaten; and the Basics, with a link to each of Moving Around and Shops, known once a script sets their
+  states;
 - **a module router** deriving from `DefaultModuleRouter`;
 - **a variable map with every required variable**, the player's settings among them, `RareWares`, for which the general
-  store shows its Tent, `CodexJournal` and `CodexBestiary`, the codex's states — and thirteen Session variables the
+  store shows its Tent, `CodexJournal`, `CodexBestiary` and `CodexTutorials`, the codex's states — and thirteen Session variables the
   framework's 2D test project's use cases store into, `UseCaseBattleResult`, `UseCaseCountdownLeft`, `UseCaseAnswer`,
   `UseCaseMusicPlaying`, `UseCaseStandX`, `UseCaseStandY`, `UseCaseStandZ`, `UseCaseStandDirection`, `UseCaseInRange`,
   `UseCasePartySlot`, `UseCaseCharacterJoined`, `UseCaseItemCount` and `UseCaseCodexState`, which a game can delete; its
