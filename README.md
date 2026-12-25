@@ -74,5 +74,10 @@ The sample is the game's side of the framework:
 - **a splash screen module of its own**, showing how a game adds a module: an id, an interface, a module, the component
   binding it in its scene, and a route.
 
+**For a game on a computer**, in Edit > Project Settings > Player > Resolution and Presentation: Fullscreen Mode at Fullscreen
+Window and Default Is Native Resolution on, so a first launch fills the screen at the display's own size; Allow Fullscreen
+Switch on, for Alt+Enter; and Resizable Window off, as the menus' layouts are drawn for 16:9 and a dragged edge makes any
+shape. Settings then offers the player full screen, a resolution and a frame rate, and Unity remembers the window.
+
 It plays no sounds: the music and SFX providers are empty and every sound in its System Sound Config is none, until a
 game gives them sounds.
