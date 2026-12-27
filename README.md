@@ -76,8 +76,10 @@ The sample is the game's side of the framework:
 
 **For a game on a computer**, in Edit > Project Settings > Player > Resolution and Presentation: Fullscreen Mode at Fullscreen
 Window and Default Is Native Resolution on, so a first launch fills the screen at the display's own size; Allow Fullscreen
-Switch on, for Alt+Enter; and Resizable Window on, as the menus, the messages and the fields fit a window of any shape.
-Settings then offers the player full screen, a resolution and a frame rate, and Unity remembers the window.
+Switch on, for Alt+Enter; Resizable Window on, as the menus, the messages and the fields fit a window of any shape; and
+Run In Background on, so the game plays on while the player is in another window, a field pausing itself wherever the
+player could have. Settings then offers the player full screen, a resolution and a frame rate, and Unity remembers the
+window.
 
 It plays no sounds: the music and SFX providers are empty and every sound in its System Sound Config is none, until a
 game gives them sounds.
