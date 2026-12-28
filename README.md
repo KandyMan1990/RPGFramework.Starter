@@ -54,6 +54,8 @@ The sample is the game's side of the framework:
   players, the transitions, the dialogue window, the variable map — and the stores the modules share;
 - **a module database**, giving each module's id its interface and its scene's name;
 - **an item database and its effects' code**, what using a Potion, a Tent or the Horn does, bound by the installer;
+- **a status database**: poison, blindness, silence, petrification, zombie and berserk, each with an icon. An Antidote cures
+  Poison, which costs 1 HP every half second walked: set its Every to 0 for a game where it costs nothing on the map;
 - **a spell database and each member's spells**, learned and paid for in MP, by a provider the installer binds;
 - **an equipment database and what each piece gives**: a weapon, armour and an accessory a member, their `Attack`
   and `Defence` worked out from their level and what they wear by a provider the installer binds;
