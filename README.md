@@ -44,7 +44,7 @@ The debug room is one more line, RPGFramework.DebugRoom's own, from its README: 
 
 Import the **Starter** sample from the Package Manager and read its `README` first: like a new project from a template,
 it needs a few steps of setup before Play — the Menu Sample and the 2D Field Sample imported, the menu's text installed,
-the field exported, the Starter's input actions made the project's, and the scenes listed in the build. Then
+the game's data exported, the Starter's input actions made the project's, and the scenes listed in the build. Then
 `Entry Point` plays a splash screen and the title, and New Game begins in the sample field.
 
 The sample is the game's side of the framework:
@@ -53,6 +53,7 @@ The sample is the game's side of the framework:
 - **a global installer** binding what the framework asks the game for — the localisation service, the music and SFX
   players, the transitions, the dialogue window, the variable map — and the stores the modules share;
 - **a module database**, giving each module's id its interface and its scene's name;
+- **a character database**: the party's three, each with their name's key and their class;
 - **an item database and its effects' code**, what using a Potion, a Tent or the Horn does, bound by the installer;
 - **a status database**: poison, blindness, silence, petrification, zombie and berserk, each with an icon. An Antidote cures
   Poison, which costs 1 HP every half second walked: set its Every to 0 for a game where it costs nothing on the map;
